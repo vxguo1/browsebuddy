@@ -7,5 +7,7 @@ h2 { font-size: 1.25rem; margin-top: 2.2rem; }
 a { color: var(--accent); }
 code, .code { font: 600 1.05em ui-monospace, Menlo, monospace; }
 .note { border-left: 4px solid var(--accent); padding: .2rem 1rem; background: color-mix(in srgb, var(--accent) 8%, transparent); }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; padding: .35rem .6rem; border-bottom: 1px solid color-mix(in srgb, GrayText 30%, transparent); }
 nav { margin-bottom: 1.5rem; font-size: .95rem; }
 footer { margin-top: 3rem; font-size: .9rem; color: GrayText; }
